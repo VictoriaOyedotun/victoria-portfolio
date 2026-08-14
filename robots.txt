@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://victoriaoyedotun.github.io/sitemap.xml
+Sitemap: https://victoriaoyedotun.github.io/victoria-portfolio/sitemap.xml
