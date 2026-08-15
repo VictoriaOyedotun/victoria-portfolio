@@ -1,7 +1,7 @@
 # Victoria Oyedotun — Portfolio
 
 [![Site checks](https://github.com/VictoriaOyedotun/victoria-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/VictoriaOyedotun/victoria-portfolio/actions/workflows/ci.yml)
-[![Live portfolio](https://img.shields.io/badge/Live%20portfolio-2457ff)](https://victoriaoyedotun.github.io/victoria-portfolio/)
+[![Live portfolio](https://img.shields.io/badge/Live%20portfolio-2457ff)](https://victoriaoyedotun.com/)
 
 A focused portfolio for Victoria Oyedotun, a full-stack software developer who works across interfaces, APIs, data, computer vision, and interactive systems.
 
@@ -61,7 +61,7 @@ The static-site check verifies that local assets referenced by the HTML files ex
 
 GitHub Pages publishes the root of the `main` branch to:
 
-https://victoriaoyedotun.github.io/victoria-portfolio/
+https://victoriaoyedotun.com/
 
 ## License
 
